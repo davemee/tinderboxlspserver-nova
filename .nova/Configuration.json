@@ -1,0 +1,16 @@
+{
+  "eablokker.tabsSidebar.config.collapsedFolders" : [
+
+  ],
+  "eablokker.tabsSidebar.config.customKindGroupsOrder" : [
+    "javascript",
+    "json",
+    "markdown"
+  ],
+  "eablokker.tabsSidebar.config.customTabOrder" : [
+    "file:\/\/\/Users\/davem\/Documents\/Support\/Nova\/tinderboxlspserver-nova\/tinderboxlspserver-nova.novaextension\/Scripts\/main.js",
+    "file:\/\/\/Users\/davem\/Documents\/Support\/Nova\/tinderboxlspserver-nova\/tinderboxlspserver-nova.novaextension\/.nova\/Configuration.json",
+    "file:\/\/\/Users\/davem\/Documents\/Support\/Nova\/tinderboxlspserver-nova\/tinderboxlspserver-nova.novaextension\/.vscode\/launch.json",
+    "file:\/\/\/Users\/davem\/Documents\/Support\/Nova\/tinderboxlspserver-nova\/tinderboxlspserver-nova.novaextension\/README.md"
+  ]
+}
